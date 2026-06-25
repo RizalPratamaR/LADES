@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengaduan | Desa Mojokerto</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="../image/LogoDesa.jpg" alt="Logo Desa">
+            <span>LADES</span>
+        </div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="pengaduan.html" class="active">Pengaduan</a>
+            <a href="login_admin.php" class="btn-admin">Admin</a>
+        </nav>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="content">
+        <section class="info">
+            <h2 class="judul-sub">Prosedur Pengaduan Masyarakat</h2>
+            <p>
+                Desa Mojokerto menyediakan layanan pengaduan masyarakat untuk menampung keluhan,
+                saran, dan laporan terkait pelayanan publik, infrastruktur, atau hal-hal yang memerlukan tindak lanjut pemerintah desa.
+            </p>
+
+            <h3 class="judul-sub">Langkah-langkah Pengaduan</h3>
+            <ol class="list-misi">
+                <li><strong>Kirim Pengaduan:</strong> Isi formulir pengaduan dengan data lengkap seperti nama, kontak, dan deskripsi masalah.</li>
+                <li><strong>Verifikasi:</strong> Tim Desa akan memeriksa keabsahan dan kelengkapan laporan Anda.</li>
+                <li><strong>Tindak Lanjut:</strong> Laporan diteruskan ke pihak terkait untuk segera ditangani.</li>
+                <li><strong>Hasil Pengaduan:</strong> Anda akan mendapatkan notifikasi status dan hasil penanganan laporan.</li>
+            </ol>
+
+            <h3 class="judul-sub">Etika dalam Melapor</h3>
+            <ul class="list-misi">
+                <li>Sampaikan laporan dengan sopan dan jelas.</li>
+                <li>Gunakan bahasa yang mudah dimengerti.</li>
+                <li>Hindari informasi palsu atau tidak berdasar.</li>
+                <li>Sertakan bukti pendukung bila ada.</li>
+            </ul>
+            
+            <div style="text-align:center; margin-top:40px;">
+                <button class="btn-lapor" onclick="bukaFormLapor()">LAPOR SEKARANG</button>
+            </div>
+
+            <div class="saran-box">
+
+                <h3>💡 Berikan Saran untuk Desa Kami</h3>
+
+                <p>
+                    Kami sangat menghargai setiap saran, ide, maupun masukan dari masyarakat
+                    demi meningkatkan kualitas pelayanan dan pembangunan Desa Mojokerto.
+                    Saran Anda akan menjadi bahan evaluasi untuk mewujudkan pelayanan yang
+                     lebih baik.
+                </p>
+
+                <div class="saran-button">
+                    <button class="btn-saran" onclick="window.location.href='saran.html'">
+                         BERIKAN SARAN
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <img src="../image/LogoDesa.jpg" alt="Logo Desa" class="footer-logo">
+
+            <div class="footer-detail">
+                <h3>Detail Kontak Pemerintah Desa Mojokerto</h3>
+                <p><strong>Alamat Kantor Desa:</strong> Jl. Raya Mojokerto No. 45, Mojokerto</p>
+                <p><strong>Telepon:</strong> 0812-3456-7890 / 0857-1234-5678</p>
+                <p><strong>Email:</strong> desamojokerto@gmail.com</p>
+
+                <div class="sosmed">
+                    <a href="https://www.instagram.com/" target="_blank">
+                        <img src="../image/ig.png" alt="Instagram">
+                    </a>
+                    <a href="https://www.tiktok.com/" target="_blank">
+                        <img src="../image/TikTok.png" alt="TikTok">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        function bukaFormLapor() {
+            // Nanti bisa diarahkan ke form pengaduan
+            window.location.href = "form_pengaduan.html";
+        }
+    </script>
+</body>
+</html>

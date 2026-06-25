@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Saran | Desa Mojokerto</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js"></script>
+</head>
+
+<body class="form-body">
+
+<div class="form-container">
+
+    <div class="form-header">
+
+        <button class="back-btn" onclick="goBack()">
+            &#8592;
+        </button>
+
+        <h2>Form Saran</h2>
+
+        <p>
+            Kami menghargai setiap saran dan masukan yang Anda berikan
+            demi meningkatkan pelayanan Desa Mojokerto.
+        </p>
+
+    </div>
+
+    <form action="../php/simpan_saran.php" method="POST">
+
+        <label>Nama</label>
+        <input
+            type="text"
+            name="nama"
+            placeholder="Masukkan nama Anda"
+            required>
+
+        <label>No. HP</label>
+        <input
+            type="tel"
+            name="nohp"
+            placeholder="Masukkan nomor HP aktif"
+            required>
+
+        <label>Alamat</label>
+        <textarea
+            name="alamat"
+            rows="3"
+            placeholder="Masukkan alamat Anda"
+            required></textarea>
+
+        <label>Isi Saran</label>
+        <textarea
+            name="saran"
+            rows="6"
+            placeholder="Tuliskan saran atau masukan Anda..."
+            required></textarea>
+
+        <div class="form-buttons">
+
+            <button
+                type="button"
+                class="btn-cancel"
+                onclick="confirmCancel()">
+
+                Batal
+
+            </button>
+
+            <button
+                type="submit"
+                class="btn-save">
+
+                Kirim Saran
+
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>

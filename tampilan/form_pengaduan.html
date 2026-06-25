@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pengaduan | Desa Mojokerto</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js"></script>
+</head>
+<body class="form-body">
+
+  <div class="form-container">
+    <div class="form-header">
+      <button class="back-btn" onclick="goBack()">&#8592;</button>
+      <h2>Form Pengaduan</h2>
+      <p>KAMI SIAP MELAYANI KELUHAN ANDA DI DESA</p>
+    </div>
+
+    <form id="pengaduanForm" action="../php/simpan_pengaduan.php" method="POST" enctype="multipart/form-data">
+      <label>Nama</label>
+      <input type="text" name="nama" id="nama" placeholder="Masukkan nama anda" required>
+
+      <label>No. HP</label>
+      <input type="tel" name="nohp" id="nohp" placeholder="Masukkan nomor HP aktif" required>
+
+      <label>Alamat</label>
+      <textarea name="alamat" id="alamat" placeholder="Masukkan alamat anda" required></textarea>
+
+      <label>Isi Laporan</label>
+      <textarea name="laporan" id="laporan" placeholder="Tuliskan laporan atau keluhan anda" required></textarea>
+
+      <label>Lokasi Kejadian</label>
+      <textarea name="lokasi" id="lokasi" placeholder="Tuliskan lokasi kejadian secara lengkap" required></textarea>
+
+      <label>Upload Foto</label>
+      <input type="file" name="foto" id="foto" accept="image/*" onchange="previewImage(event)">
+      <div class="preview-container">
+        <img id="preview" alt="Preview Foto" style="display:none;">
+      </div>
+
+      <div class="form-buttons">
+        <button type="button" class="btn-cancel" onclick="confirmCancel()">Batal</button>
+        <button type="submit" id="btnSimpan" class="btn-save">Simpan</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>

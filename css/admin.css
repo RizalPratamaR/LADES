@@ -1,0 +1,262 @@
+/* =========================
+   Google Font
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* =========================
+   Header
+========================= */
+
+.page-header{
+    margin-bottom:25px;
+}
+
+.page-header h1{
+    font-size:28px;
+    color:#2c3e50;
+}
+
+/* =========================
+   Container
+========================= */
+
+.container{
+    width:95%;
+    max-width:1200px;
+    margin:30px auto;
+    padding:20px;
+}
+
+/* =========================
+   Card
+========================= */
+
+.card{
+    background:#fff;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+
+/* =========================
+   Informasi Pelapor
+========================= */
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.info-item{
+    display:flex;
+    flex-direction:column;
+}
+
+.info-item label{
+    font-size:14px;
+    color:#888;
+    margin-bottom:5px;
+}
+
+.info-item p{
+    font-size:16px;
+    font-weight:500;
+    color:#222;
+}
+
+/* =========================
+   Form
+========================= */
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+input,
+textarea,
+select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    border-color:#0d6efd;
+}
+
+textarea{
+    resize:none;
+    min-height:140px;
+}
+
+/* =========================
+   Gambar
+========================= */
+
+.img-preview{
+    width:100%;
+    max-width:350px;
+    border-radius:10px;
+    margin-top:10px;
+    border:1px solid #ddd;
+}
+
+/* =========================
+   Tombol
+========================= */
+
+.form-actions{
+    margin-top:25px;
+    display:flex;
+    gap:15px;
+}
+
+/* Tombol Kembali */
+
+.btn-back{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    background:#0d6efd;
+    color:#fff;
+    text-decoration:none;
+
+    padding:10px 18px;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+
+    transition:.3s;
+}
+
+.btn-back:hover{
+    background:#0b5ed7;
+}
+
+.btn-simpan{
+    background:#0d6efd;
+    color:#fff;
+    border:none;
+    padding:12px 28px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-simpan:hover{
+    background:#0b5ed7;
+}
+
+.btn-batal{
+    background:#dc3545;
+    color:#fff;
+    border:none;
+    padding:12px 28px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-batal:hover{
+    background:#bb2d3b;
+}
+
+/* =========================
+   Tabel
+========================= */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th{
+    background:#0d6efd;
+    color:white;
+}
+
+th,
+td{
+    padding:14px;
+    border-bottom:1px solid #eee;
+}
+
+tr:hover{
+    background:#f8f9fa;
+}
+
+/* =========================
+   Status
+========================= */
+
+.status{
+    padding:6px 14px;
+    border-radius:20px;
+    color:white;
+    font-size:13px;
+}
+
+.valid{
+    background:#198754;
+}
+
+.proses{
+    background:#ffc107;
+    color:#222;
+}
+
+.tidak-valid{
+    background:#dc3545;
+}
+
+.selesai{
+    background:#0dcaf0;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media(max-width:768px){
+
+.info-grid{
+    grid-template-columns:1fr;
+}
+
+.form-actions{
+    flex-direction:column;
+}
+
+.img-preview{
+    max-width:100%;
+}
+
+}
